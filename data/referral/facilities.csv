@@ -1,0 +1,171 @@
+name,type,tier,lat,lon,source
+Nagappa Hadli Hospital,hospital,general,13.08299,77.5489,osm:node/1463452754
+Ketham's Hospital Pvt. Ltd,hospital,general,13.06866,77.55826,osm:node/1463656830
+Deeksha Orthopaedic Hospital,hospital,general,13.09739,77.59649,osm:node/1464782617
+Shushrusha Hospital,hospital,general,13.09973,77.59802,osm:node/1464783198
+Chaitanya Hospital,hospital,general,13.09909,77.58619,osm:node/1467969798
+Nelamangala General Hospital,chc,,13.09878,77.39123,osm:node/1471781389
+Muddenahalli Primary Health Center,phc,,13.40372,77.69687,osm:node/1883718609
+Dhanavantri Hospital,hospital,general,13.0834,77.63486,osm:node/1988322107
+Soukya Hospital,hospital,general,13.07747,77.55875,osm:node/2343099977
+Regal Hospital,hospital,general,13.08305,77.63472,osm:node/4445179843
+Agarahara Government Hospital,chc,,13.09573,77.62731,osm:node/4544234694
+Bangalore Prime Hospital,hospital,general,13.06684,77.63905,osm:node/5966255497
+Omega Multispeciality Hospital,hospital,general,13.10019,77.58134,osm:node/6630713206
+NDR Hospital,hospital,general,13.09578,77.57929,osm:node/6630713207
+M S Ramaiah Harsha Hospital,hospital,general,13.08569,77.4127,osm:node/6937956957
+N.D.R. Hospital,hospital,general,13.09652,77.57877,osm:node/6938637677
+N.R.V Hospital,hospital,general,13.16311,77.62934,osm:node/6938637678
+Krishnadevaraya Hospital And Research Centre,hospital,general,13.14988,77.60825,osm:node/6938685761
+"Mission Hospital, Bengaluru Rural",hospital,general,13.07441,77.78355,osm:node/6938690199
+G E F Eye Hospital,hospital,specialist,13.06721,77.78027,osm:node/6938695175
+Apple Hospital,hospital,general,13.10392,77.58379,osm:node/6938775815
+Rajalakshmi Hospital,hospital,general,13.0842,77.53089,osm:node/6938864290
+"Sharada Hospital, Bengaluru Rural",hospital,general,13.09662,77.39722,osm:node/6938868529
+"Prasad Hospital, Bengaluru Rural",hospital,general,13.09924,77.39188,osm:node/6939294579
+Sarathi Putta Hospital,hospital,general,13.3068,77.54213,osm:node/6944097317
+Medi Derma Hospital,hospital,general,13.05556,77.65171,osm:node/6944231456
+Mathru Shree Hospital,hospital,general,13.09389,77.39299,osm:node/6944231467
+Rajankunte Hospital,hospital,general,13.1731,77.56409,osm:node/6944256049
+Sri Rama Hospital,hospital,general,13.29192,77.54149,osm:node/6944336081
+"Prasad Hospital, Bengaluru Urban",hospital,general,13.09835,77.57737,osm:node/6944464768
+Saranalaya Hospital,hospital,general,13.12152,77.61261,osm:node/6944464779
+Amrutha Hospital,hospital,general,13.06575,77.59927,osm:node/6944577884
+"Manasa Hospital, Chikkaballapur",hospital,general,13.43394,77.73065,osm:node/6947003714
+"Manasa Hospital, Devana Halli Town",hospital,general,13.25089,77.71533,osm:node/6947003719
+Ashwini Hospital,hospital,general,13.07462,77.78541,osm:node/6947605383
+Sri Manjunatha Hospital,hospital,general,13.43331,77.72981,osm:node/6947675186
+Doddaballapur Government Hospital,chc,,13.29229,77.54405,osm:node/6948612047
+Sri Shirdi Sai Hospital,hospital,general,13.24391,77.71119,osm:node/6948660801
+Lakshmi Hospital,hospital,general,13.15793,77.62521,osm:node/6948725861
+"Sri Srinivasa Hospital, Bengaluru Rural",hospital,general,13.07406,77.78553,osm:node/6950412312
+Kuvempunagara PHC,phc,,13.0614,77.55137,osm:node/7202935755
+"Govt hospital,Rajanukunte",hospital,general,13.17521,77.56456,osm:node/7202935764
+Hesaraghatta Primary Health Centre,phc,,13.13747,77.49163,osm:node/7202935773
+PHC Bettahalasuru,phc,,13.15923,77.61108,osm:node/7202935785
+"PHC, Chikkabanavara",phc,,13.08869,77.4953,osm:node/7202935794
+"PHC, Hasurvalli",phc,,13.19209,77.36404,osm:node/7202935800
+Karuna Trust PHC,phc,,13.20852,77.38083,osm:node/7202935805
+"PHC, Bagaluru",phc,,13.14158,77.67029,osm:node/7202935812
+K Narayanapura Urban Primary Health Centre,phc,,13.06319,77.64235,osm:node/7202935818
+Hoskote Government Hospital,chc,,13.07702,77.80112,osm:node/7202935825
+"Government Hospital, Budigere",chc,,13.13765,77.74481,osm:node/7202935841
+Kodigehalli Urban Primary Health Centre,phc,,13.05961,77.57675,osm:node/7202935857
+M S Palya Urban Primary Health Centre,phc,,13.08035,77.55344,osm:node/7202935858
+Sadahalli PHC,phc,,13.20619,77.64585,osm:node/7202935873
+"PHC, Aradeshanahalli",phc,,13.2202,77.56174,osm:node/7202935874
+"PHC, Dodda Tumkur",phc,,13.2262,77.52748,osm:node/7202935884
+PHC Bidarahalli,phc,,13.05986,77.71625,osm:node/7202935892
+Chikkajala Primary Health Centre,phc,,13.17344,77.63431,osm:node/7202935901
+Kanasavadi PHC,phc,,13.20451,77.43568,osm:node/7202935904
+Sonnenahalli Primary Health Centre,phc,,13.194,77.5018,osm:node/7202935905
+Maralenahalli PHC,phc,,13.32827,77.47315,osm:node/7202986968
+"Government Hospital, Godlu Muddenahalli",chc,,13.32774,77.77801,osm:node/7202986971
+Kundana PHC,phc,,13.25742,77.61913,osm:node/7202986984
+Hulikunte PHC,phc,,13.27183,77.35237,osm:node/7202986987
+"Government Hospital, Hosahalli",chc,,13.4387,77.4605,osm:node/7202987008
+Jangamakote Phc,phc,,13.26159,77.84698,osm:node/7202987016
+Government Hospital Tubagere PHC,chc,,13.37189,77.56902,osm:node/7202987017
+PHC Avathi,phc,,13.29659,77.72972,osm:node/7202987022
+Koira PHC,phc,,13.3049,77.64085,osm:node/7202987026
+CHC Vijayapura,chc,,13.29241,77.78719,osm:node/7202987060
+S.S.Ghati PHC,phc,,13.41005,77.53072,osm:node/7202987067
+PHC Meluru,phc,,13.3479,77.82409,osm:node/7202987077
+Koneghatta PHC,phc,,13.31253,77.60137,osm:node/7202987100
+District Hospital,hospital,general,13.43529,77.72572,osm:node/7202987107
+"PHC, Channarayapatana",phc,,13.2487,77.79439,osm:node/7202987122
+PHC Doddahejjaji,phc,,13.2712,77.41616,osm:node/7202987130
+Sai Hospital,hospital,general,13.07013,77.63291,osm:node/7213498681
+Shekar Super Speciality Eye Centre,hospital,specialist,13.07274,77.55648,osm:node/7577248179
+Aveksha Hospital,hospital,general,13.08178,77.54091,osm:node/7577248184
+Vijaya Health Centre,phc,,13.06917,77.5595,osm:node/7577248208
+Global Health Centre,phc,,13.08135,77.5484,osm:node/7577248213
+Navya Hospital,hospital,general,13.05248,77.61209,osm:node/7577248218
+Icon Hospital,hospital,general,13.05282,77.6041,osm:node/7577248224
+Santhamma Hospital,hospital,general,13.08669,77.55357,osm:node/7577248239
+Shree Sai Hospital,hospital,general,13.08858,77.54551,osm:node/7577248262
+Axis Hospital,hospital,general,13.06586,77.60421,osm:node/7577248265
+Eswar Women and Day Care Hospital,hospital,general,13.06585,77.59928,osm:node/7577248269
+NDR Multi Speciality Hospital,hospital,general,13.10517,77.60279,osm:node/7579683177
+Chiguru Hospital,hospital,general,13.17063,77.56423,osm:node/7579683179
+Vinay ENT Hospital,hospital,general,13.30004,77.54311,osm:node/7579683185
+Krishna Nethralaya,hospital,specialist,13.09785,77.59685,osm:node/7579683189
+Valens Hospitals,hospital,general,13.12098,77.61761,osm:node/7579683193
+L V Hospital,hospital,general,13.28942,77.54282,osm:node/7579683198
+Lakshmi Eye Hospital,hospital,specialist,13.29182,77.54268,osm:node/7579683199
+Sri Satya Sai Hospital,hospital,general,13.2569,77.55272,osm:node/7579683202
+Bengalure Hospital,hospital,general,13.10391,77.57549,osm:node/7579683203
+Sriharsha Hospital,hospital,general,13.29046,77.5417,osm:node/7579683205
+Drishti Eye Hospital,hospital,specialist,13.29366,77.54231,osm:node/7579683206
+Shree Kempegowda Hospital,hospital,general,13.28027,77.55376,osm:node/7579683209
+Primary Health Centre,phc,,13.18704,77.55018,osm:node/7579683211
+Amruth Hospital,hospital,general,13.10258,77.62789,osm:node/7579683213
+Manasa Hospital,hospital,general,13.30369,77.54428,osm:node/7579683214
+Saralaya Hospital,hospital,general,13.12174,77.62948,osm:node/7579683217
+Reva Health Centre,phc,,13.11549,77.63582,osm:node/7579683218
+Apurva Hospital,hospital,general,13.10134,77.59858,osm:node/7579683219
+Om Shakthi Hospital,hospital,general,13.12157,77.61261,osm:node/7579683220
+Nandi Multispeciality Hospital,hospital,general,13.3051,77.54529,osm:node/7579683221
+Shadab Hospital,hospital,general,13.10252,77.62785,osm:node/7579683225
+Jayalakshmi Hospital,hospital,general,13.09891,77.59622,osm:node/7579683232
+Sri Arogya Hospital,hospital,general,13.12157,77.62505,osm:node/7579683240
+Sapthagiri Hospital,hospital,general,13.12137,77.61748,osm:node/7579683247
+Pavan Hospitals,hospital,general,13.09815,77.59614,osm:node/7579683251
+Kushi Hospital,hospital,general,13.09381,77.58042,osm:node/7579683252
+Vikrant Hospital,hospital,general,13.14283,77.67274,osm:node/7579683253
+Anandamaya Hospital,hospital,general,13.29051,77.54148,osm:node/7579683255
+Varsha Hospital,hospital,general,13.10266,77.62979,osm:node/7579683258
+Government Hospital,chc,,13.09039,77.49668,osm:node/8188038448
+Bangalore Healthcare Center Pranav Ayurveda Hospital,hospital,general,13.077,77.5581,osm:node/8188038463
+Kruthika Hospital,hospital,general,13.06501,77.5042,osm:node/8188038495
+Fathima Hospital,hospital,general,13.05595,77.53295,osm:node/8188038523
+Shree Manyata Hospitals,hospital,general,13.05445,77.63164,osm:node/9527967835
+MEDSTAR Speciality Hospital,hospital,general,13.05813,77.58604,osm:node/11407254183
+Shivaprasad Health Centre,phc,,13.10245,77.59524,osm:node/11516691525
+Esha Hospital,hospital,general,13.09807,77.56738,osm:node/11932360089
+Manipal Hospital OPD,hospital,general,13.06246,77.59223,osm:node/11949327621
+Motherhood Children's Hospital,hospital,general,13.06201,77.59306,osm:node/12117952601
+Sri Satya Sai Sarla Memorial Hospital,hospital,general,13.40104,77.70165,osm:node/12600347501
+Jain Mission Hospital,hospital,general,13.40639,77.7273,osm:node/12609025501
+Sunshine Hospital,hospital,general,13.05959,77.64852,osm:node/14072044535
+Kriyashila Hospitals,hospital,general,13.06498,77.64711,osm:node/14353622721
+BEL Hospital,hospital,general,13.05034,77.55676,osm:way/42407828
+Railways Hospital,hospital,general,13.10411,77.583,osm:way/82432632
+KK Hospital,hospital,general,13.09714,77.58939,osm:way/82494617
+Manipal Hospital,hospital,general,13.05095,77.59387,osm:way/160906231
+Chikkaballapura District Hospital,hospital,general,13.43783,77.72886,osm:way/220474362
+Mvj Hospital,hospital,general,13.07773,77.81214,osm:way/235666047
+"Government Hospital, Devanahalli",chc,,13.25686,77.72732,osm:way/239436040
+Bendiganahalli Primary Health Centre,phc,,13.21634,77.83149,osm:way/251197898
+Dr. Agarwal Eye Hospital,hospital,specialist,13.09431,77.58071,osm:way/345926542
+"Neha Prakash Hospital, Bengaluru Urban",hospital,general,13.10773,77.57173,osm:way/346156811
+Sri Lakshmi Venkateshwara Hospital,hospital,general,13.10563,77.5773,osm:way/346190765
+Prolife Hospital,hospital,general,13.06508,77.59363,osm:way/346195951
+Yelahanka Government Hospital,chc,,13.09957,77.59629,osm:way/487591672
+Shirdi Sai Hospital,hospital,general,13.06685,77.63942,osm:way/525508983
+Nrr Hospital,hospital,general,13.07252,77.50359,osm:way/726119799
+Meluru Government Hospital,chc,,13.34796,77.82399,osm:way/726127665
+Melur Government Hospital,chc,,13.34855,77.8264,osm:way/726128271
+Jeevan Hospital,hospital,general,13.4353,77.73115,osm:way/726131090
+Arunodaya Hospitals,hospital,general,13.05707,77.50851,osm:way/726190880
+Deeksha Hospital,hospital,general,13.09824,77.59705,osm:way/726506664
+CRPF Hospital,hospital,general,13.12478,77.57641,osm:way/766720021
+Navachethana Hospital,hospital,general,13.10361,77.5838,osm:way/773577275
+Jindal Naturecure Institute hospital,hospital,general,13.04895,77.483,osm:way/785273431
+Aster CMI Hospital,hospital,general,13.05453,77.59187,osm:way/1040899005
+Rainbow Children's Hospital,hospital,general,13.06556,77.59374,osm:way/1040899015
+Sparsh Hospital,hospital,general,13.09497,77.59864,osm:way/1110808778
+Government Primary Health Centre,phc,,13.09727,77.64775,osm:way/1168448945
+KPTCL Hospital Yelahanka,hospital,general,13.11668,77.58007,osm:way/1182880586
+Manipal Hospital North,hospital,general,13.10763,77.60338,osm:way/1209132340
+Anupamaa Hospital,hospital,general,13.0938,77.58937,osm:way/1233498703
+Brains Hospital,hospital,general,13.11839,77.60821,osm:way/1272767220
+Tindlu Primary Health Centre,phc,,13.07499,77.56733,osm:way/1307652926
+East Point Hospital and Medical College,hospital,general,13.05293,77.71727,osm:way/1414809361
+ESI Hospital,hospital,general,13.26745,77.5647,osm:way/1416230882
+Apex Hospital,hospital,general,13.11514,77.63392,osm:way/1427144679
+"Atreya Ayurvedic Medical College, Hospital and Research Centre",hospital,general,13.29869,77.50832,osm:way/1443200784
+Mother and Child Hospital,hospital,general,13.06493,77.82697,osm:way/1462859697
+BGS Medical College Hospital,hospital,general,13.09125,77.42622,osm:way/1495637250
+HMT Hospital,hospital,general,13.04956,77.55092,osm:way/1559251643
+Urban Primary Health Centre Atturu,phc,,13.10278,77.56654,osm:way/1570271972

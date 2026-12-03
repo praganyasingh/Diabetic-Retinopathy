@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Data & models (too large / private for git — see README for how to get them)
+data/raw/*
+data/processed/*
+data/analytics.db
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/trained/*.pth
+
+# Generated outputs
+outputs/heatmaps/*
+outputs/lesion_overlay/*
+outputs/reports/*
+!outputs/heatmaps/.gitkeep
+!outputs/lesion_overlay/.gitkeep
+!outputs/reports/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
