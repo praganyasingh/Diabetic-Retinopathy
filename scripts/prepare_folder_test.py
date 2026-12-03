@@ -1,24 +1,3 @@
-"""
-Prepares data/processed/test/{0,1} from a dataset that is organised as
-folders of images instead of a CSV — e.g. the Kaggle dataset
-"binary-classification-data-aptos-and-messidor", whose images sit in
-class_0 / class_1 folders (possibly inside train/val/test subfolders).
-
-The script walks everything under --root, treats every image whose parent
-folder is named class_0 / class_1 (or 0 / 1) as that label, and writes it
-through the same preprocessing + quality gate used for the training data.
-Ignore any train/val/test subfolders: ALL images found are used as the test
-set, since none of this data is used for training.
-
-IMPORTANT: this dataset mixes APTOS and Messidor images, so it is a
-"different sources than EyePACS" test, not a Messidor-only one. Also confirm
-on the dataset's Kaggle page what class_1 means (it should be the
-referable / DR-present side) before trusting the sensitivity numbers.
-
-Usage:
-    python scripts/prepare_folder_test.py --root data/raw/aptos_messidor
-"""
-
 import argparse
 import os
 import cv2
