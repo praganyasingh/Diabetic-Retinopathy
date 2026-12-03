@@ -1,51 +1,3 @@
-"""
-Prepares data/processed/{train,val}/{0,1} from a dataset that is ALREADY
-split into separate train/val(/test) CSVs by the provider — as opposed to
-a one-CSV script that does its own splitting.
-
-This is the right script for this project's actual training data: three
-pre-split files (trainLabels.csv, valid.csv, test.csv) that all share a
-`name,diagnosis` schema with binary labels (0 = not referable, 1 = referable
-DR), where test.csv additionally tags each row with a one-letter source
-prefix ("X_"/"Y_") that is NOT part of the real filename and needs to be
-stripped before looking the image up on disk.
-
-Because the splits are already fixed by the provider, this script does NOT
-re-split anything — it just maps each CSV straight to its matching
-data/processed/<split>/ folder, running every image through the same
-preprocessing + quality gate used everywhere else in the project.
-
-What about test.csv? This project uses Messidor (prepared separately via
-prepare_messidor_test.py) as the held-out TEST set, specifically so the
-reported test metrics come from a different hospital/camera/population than
-training — a much more honest measure of real-world generalization than an
-EyePACS-vs-EyePACS test split, where a model can learn provider-specific
-quirks (camera, preprocessing, even file-naming) that don't transfer to a
-rural clinic's camera. So by default test.csv's images are written to
-data/processed/eyepacs_holdout/ instead of data/processed/test/ — not used
-by train.py or evaluate.py automatically, but there if you want a second,
-same-distribution sanity check alongside the Messidor numbers. Pass
---test-as train to fold them into training instead (more data, no holdout).
-
-This script also reports (does not silently fix) any patient overlap
-ACROSS the provided splits — i.e. the same patient's eyes appearing in both
-trainLabels.csv and valid.csv. A pre-split dataset can still have this if
-whoever split it didn't group by patient; this script can't move images
-between files it was told are "the" train/val/test sets, so it surfaces the
-number instead so you know how much to trust the gap between train and val
-performance.
-
-Usage (this project's actual dataset):
-    python scripts/prepare_presplit_dataset.py \\
-        --train-csv data/raw/eyepacs/trainLabels.csv --train-images data/raw/eyepacs/train \\
-        --val-csv   data/raw/eyepacs/valid.csv       --val-images   data/raw/eyepacs/valid \\
-        --test-csv  data/raw/eyepacs/test.csv        --test-images  data/raw/eyepacs/test \\
-        --test-as separate
-
-If all three CSVs' images actually live in one shared folder, pass that
-same folder to all three --*-images flags.
-"""
-
 import argparse
 import os
 import cv2
@@ -155,8 +107,6 @@ def main():
                                  args.id_col, args.label_col, args.ext,
                                  args.skip_bad_quality, strip_source_prefix=True)
 
-    # Patient-overlap report across the splits as GIVEN (informational only —
-    # this script trusts the provider's split and does not move images).
     print("\nCross-split patient overlap (informational — ids normalized by "
           "stripping any X_/Y_ source prefix):")
     def norm_ids(df):
