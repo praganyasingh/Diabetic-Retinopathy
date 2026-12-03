@@ -1,41 +1,3 @@
-"""
-Prepares data/processed/test/{0,1} from Messidor, used as this project's
-real held-out TEST set — deliberately a different dataset from training
-(EyePACS-derived), so the reported test metrics reflect a different
-hospital, camera and patient population instead of just a same-provider
-train/test split. That's a much more honest check of whether the model
-generalizes, which matters a lot for a tool meant for a rural clinic whose
-camera and patients won't look like EyePACS's either.
-
-Messidor publishes its own 0-3 DR grading (not the EyePACS 0-4 scale):
-    R0 - no DR
-    R1 - mild (microaneurysms only)
-    R2 - moderate (more than microaneurysms, less than severe)
-    R3 - severe (extensive hemorrhages / venous beading / IRMA)
-This script converts that to this project's binary "referable" label the
-same way the rest of the project does: referable = moderate-or-worse,
-i.e. grade >= --referable-min-grade (default 2). That default follows the
-threshold used in the DR screening literature this project's binary
-framing is itself based on (e.g. Gulshan et al. 2016, JAMA) — "referable"
-meaning an ophthalmologist needs to look at it, not just routine annual
-screening. Pass --referable-min-grade 1 if you'd rather match "any DR" as
-referable instead.
-
-Messidor's own metadata files vary by mirror/release (an .xls per image
-subset, a combined .csv, sometimes named "Annotation" or "Diagnosis"), and
-you may need to point this script at your actual file and column names —
-it does NOT assume a fixed schema the way prepare_presplit_dataset.py can,
-since this project's own CSVs already had a known shape. Re-run with
---list-columns if your Messidor file's columns don't match the defaults
-below and the script stops asking you to confirm them.
-
-Usage (adjust column names to what your Messidor CSV actually has):
-    python scripts/prepare_messidor_test.py \\
-        --csv data/raw/messidor/messidor_data.csv \\
-        --images data/raw/messidor/images \\
-        --id-col image_id --grade-col adjudicated_dr_grade --ext .tif
-"""
-
 import argparse
 import os
 import cv2
@@ -50,8 +12,6 @@ from src.quality_check import check_image_quality
 from src.config import DATA_PROCESSED_DIR, IMG_SIZE
 from src.patient_id import strip_known_extension
 
-# Common column-name variants seen across Messidor mirrors/releases, tried
-# in order if the user doesn't pass --id-col/--grade-col explicitly.
 CANDIDATE_ID_COLS = ["id_code", "image_id", "Image name", "image", "name", "filename"]
 CANDIDATE_GRADE_COLS = [
     "adjudicated_dr_grade", "diagnosis", "Retinopathy grade",
