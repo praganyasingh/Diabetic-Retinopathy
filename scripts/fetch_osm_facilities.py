@@ -1,27 +1,3 @@
-"""
-Downloads REAL health facilities and villages near Bangalore from
-OpenStreetMap (Overpass API) and writes the two CSVs that
-src/referral_network.py uses:
-
-    data/referral/facilities.csv   name,type,tier,lat,lon,source
-    data/referral/villages.csv     name,lat,lon,source
-
-Needs internet. Run from the project root:
-
-    python scripts/fetch_osm_facilities.py
-    python scripts/fetch_osm_facilities.py --bbox 13.05,77.35,13.45,77.85 --max-villages 40
-
---bbox is south,west,north,east in degrees. The default covers rural
-Bangalore (Devanahalli, Doddaballapur, Hoskote, Nelamangala, Anekal side).
-
-IMPORTANT - check the output before relying on it:
-  * OpenStreetMap coverage of rural PHCs is patchy. Open facilities.csv, delete
-    rows that are not real PHCs/CHCs/hospitals, and add missing ones by hand
-    (cross-check with the Karnataka NHM / HMIS facility list or the Karnataka
-    health department directory).
-  * Facility type is guessed from the name (PHC / CHC / hospital / eye centre).
-    Rows it cannot classify are skipped and printed so you can add them.
-"""
 import argparse
 import csv
 import math
