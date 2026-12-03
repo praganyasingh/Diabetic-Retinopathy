@@ -1,16 +1,3 @@
-"""
-FastAPI backend.
-
-Run from the project root:
-    uvicorn backend.main:app --reload
-
-Endpoints:
-    POST /analyze     - image + age + gender -> prediction, Grad-CAM, clinical info
-    GET  /analytics    - aggregated stats (severity by age group / gender, etc.)
-    GET  /records       - raw per-patient log
-    GET  /outputs/...  - static files (heatmaps, overlays, PDF reports)
-"""
-
 import os
 import shutil
 import sys
@@ -62,8 +49,7 @@ async def analyze(
     except ValueError as e:
         raise HTTPException(status_code=400, detail=str(e))
 
-    # Only log to analytics if we actually got a prediction (image passed
-    # the quality gate and the model loaded correctly).
+    
     if results.get("prediction"):
         add_record(
             filename=file.filename,
@@ -73,9 +59,6 @@ async def analyze(
             confidence=results.get("confidence"),
         )
 
-        # This is the one place the classifier's output and the referral
-        # network connect: the predicted severity decides which tier of
-        # facility the patient gets routed to.
         if village:
             results["referral"] = get_referral_recommendation(village, results["prediction"])
 
